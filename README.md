@@ -1,1 +1,2 @@
-"# 20-Essential-DSA-patterns-" 
+#20 essential DSA patterns for placements
+
