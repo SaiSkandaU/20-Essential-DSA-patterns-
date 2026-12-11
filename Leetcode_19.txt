@@ -1,0 +1,16 @@
+class Solution:
+    def removeNthFromEnd(self, head: ListNode | None, n: int) -> ListNode | None:
+        dummy=ListNode
+        dummy.next=head
+        A=B=dummy			#A= Ahead
+        for _ in range(n+1):		#B=Behind
+            A=A.next
+        while A:
+            B=B.next
+            A=A.next
+        
+        B.next=B.next.next
+        return dummy.next
+        
+
+        
