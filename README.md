@@ -1,4 +1,5 @@
 20 essential DSA patterns for placements (Python code)
 
-1. Remove the Nth node from end of the list- Leetcode 19
+1. Remove the Nth node from end of the list- Leetcode 19(Pattern- Slow and fast pointer)
+2. Merge Intervals-Leetcode 56(Overlapping Intervals)
 
