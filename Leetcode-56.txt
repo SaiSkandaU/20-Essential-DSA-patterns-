@@ -1,0 +1,15 @@
+Problem- Merge Intervals
+
+
+class Solution:
+    def merge(self, intervals: list[list[int]]) -> list[list[int]]:
+        intervals.sort(key=lambda interval: interval[0])
+        M=[]   #initializing merged array.
+        for interval in intervals:
+            #checking the condition to merge, less than interval add
+            #greater than index of interval merge 1st element of interval and max of elements of other interval.
+            if not M or M[-1][1]<interval[0]:
+                M.append(interval)
+            else:
+                M[-1]=[M[-1][0],max(M[-1][1],interval[1])]
+        return M
