@@ -2,4 +2,5 @@
 
 1. Remove the Nth node from end of the list- Leetcode 19(Pattern- Slow and fast pointer)
 2. Merge Intervals-Leetcode 56(Overlapping Intervals)
-
+3. Insert Intervals-Leetcode 57(Overlapping Intervals)
+   
