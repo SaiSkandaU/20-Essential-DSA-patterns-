@@ -1,0 +1,17 @@
+Leetcode- 206 Reverse Linked List(Python code)
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+class Solution:
+    def reverseList(self, head: ListNode | None) -> ListNode | None:
+        curr=head
+        prevnode=None
+        while curr:
+            temp=curr.next
+            curr.next=prevnode
+            prevnode=curr
+            curr=temp
+        head=prevnode
+        return prevnode
