@@ -8,6 +8,8 @@
 6. As far from land as possible(BFS)-Leetcode 1162
 7. Reverse Linked List(Linked List Reversal Pattern)- Leetcode 206
 8. Swap nodes in pairs(Linked list reversal patterns)- Leetcode-24
+9. Binary Tree Level Order Traversal(Level Order Traversal)-Leetcode-102
+    
    
    
 
